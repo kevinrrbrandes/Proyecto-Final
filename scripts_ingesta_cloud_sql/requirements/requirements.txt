@@ -1,0 +1,10 @@
+functions-framework==3.*
+pandas
+google-cloud-bigquery
+google-cloud-bigquery-storage
+google-cloud
+mysql-connector-python
+google-api-python-client
+SQLAlchemy
+pyarrow
+pandas
